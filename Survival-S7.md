@@ -15,7 +15,7 @@ There are mainly 2 types of currency :
 
 -‎ Coins
 
-* You can check your balance using /mcicoin
+* You can check your coins using /mcicoin
 * The main source of earning coins are by just voting for the server /vote.
 
 ## RTP
@@ -23,9 +23,14 @@ There are mainly 2 types of currency :
 Use /rtp to randomly teleport to a safe location in one of the three worlds — Overworld, Nether, or End.
 
 ## Custom Enchants
+
 * Use /ce to open the Custom Enchants menu. Here you can get powerful and unique enchantments beyond the vanilla ones!
 * Use /tinkerer to trade unwanted custom enchanted items and books for magical dust or experience.
 * Use /alchemist to combine dust or convert enchantment books
+
+## Auction House
+
+Use /ah to access the Auction House! Here, you can sell your items to other players or browse what others are selling. Bid for great deals or list your own items for others to buy — it's a whole marketplace in one command!
 
 ## Tournaments
 
@@ -48,7 +53,6 @@ A much harder version — mobs hit harder, take more damage, and only the toughe
 ## Chat Games
 
 At random intervals, a question will pop up in the chat. The first player to answer correctly within 20 seconds will win money, custom enchants, or crate keys as the reward. The types of games include Unscramble, Unreverse, Reaction, and Math — with questions randomly selected from these categories.
-
 
 ## Gamble
 
